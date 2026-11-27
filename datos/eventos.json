@@ -1,0 +1,1066 @@
+{
+  "_ayuda": "Cada evento va en la lista. fecha = AAAA-MM-DD. Si la fecha ya pasó, la página lo muestra en la galería; si no, arriba como próximo evento. Las fotos se ponen en fotos/<id>/ y se corre herramientas/actualizar_fotos.py, que completa 'fotos' solo.",
+  "instagram": "https://www.instagram.com/nortcomic/",
+  "eventos": [
+    {
+      "id": "frikolecta-2026",
+      "nombre": "Frikolecta Solidaria",
+      "bajada": "Despedimos el año con la mejor comunidad de Jesús María",
+      "fecha": "2026-12-13",
+      "hora": "16:00",
+      "lugar": "Explanada del Ferrocarril",
+      "ciudad": "Jesús María, Córdoba",
+      "mapa": "https://www.google.com/maps/search/?api=1&query=Explanada+del+Ferrocarril+Jes%C3%BAs+Mar%C3%ADa+C%C3%B3rdoba",
+      "entrada": "Libre y gratuita",
+      "descripcion": "La primera Frikolecta Solidaria de NortComic: una tarde de cultura pop para juntar juguetes y que más chicos tengan un regalo estas fiestas. Traé un juguete nuevo o usado, completo y en buen estado. La donación es voluntaria: lo importante es venir, pasarla bien y, entre todos, dar una mano.",
+      "actividades": [
+        "Música e invitados",
+        "Cosplay",
+        "Baile",
+        "Circo con magia y maldiciones",
+        "Emprendedores frikis",
+        "Colecta de juguetes"
+      ],
+      "stands": [
+        "moshimosh.co",
+        "fafafita.012",
+        "tienda.kimetsu",
+        "unminipapelito_ok",
+        "fancy.nails.and.art",
+        "__neko.moon__",
+        "delmichi_cba"
+      ],
+      "enlaces": [
+        {
+          "texto": "Inscribite al concurso de cosplay",
+          "url": "https://forms.gle/KsJm2Zi8SS8uTwCi7"
+        }
+      ],
+      "afiche": "",
+      "fotos": []
+    },
+    {
+      "id": "nortcomic-2026",
+      "nombre": "NortComic 2026",
+      "bajada": "Séptima edición",
+      "fecha": "2026-10-11",
+      "lugar": "",
+      "ciudad": "Jesús María, Córdoba",
+      "descripcion": "Música, puestos de venta, amigos que vemos una vez al año y el mejor desfile de cosplayers desde que empezamos.",
+      "afiche": "",
+      "fotos": []
+    },
+    {
+      "id": "horrorama-2026",
+      "nombre": "Horrorama 2026",
+      "fecha": "2026-01-01",
+      "fecha_texto": "2026",
+      "ciudad": "Jesús María, Córdoba",
+      "descripcion": "",
+      "afiche": "",
+      "fotos": []
+    },
+    {
+      "id": "frikorama",
+      "nombre": "Frikorama",
+      "fecha": "2024-01-01",
+      "fecha_texto": "",
+      "ciudad": "Jesús María, Córdoba",
+      "descripcion": "",
+      "afiche": "",
+      "fotos": []
+    },
+    {
+      "id": "nortcomic-2025",
+      "nombre": "NortComic 2025",
+      "bajada": "Sexta edición",
+      "fecha": "2025-10-12",
+      "ciudad": "Jesús María, Córdoba",
+      "descripcion": "Bandas en vivo, cosplay, juegos, puestos de venta y mucha gente frikeando en Jesús María.",
+      "afiche": "",
+      "fotos": [
+        {
+          "img": "fotos/nortcomic-2025/00_tapa.jpg",
+          "mini": "fotos/nortcomic-2025/mini/00_tapa.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2025/2025-01.jpg",
+          "mini": "fotos/nortcomic-2025/mini/2025-01.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2025/2025-02.jpg",
+          "mini": "fotos/nortcomic-2025/mini/2025-02.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2025/2025-03.jpg",
+          "mini": "fotos/nortcomic-2025/mini/2025-03.jpg",
+          "w": 400,
+          "h": 600
+        },
+        {
+          "img": "fotos/nortcomic-2025/2025-04.jpg",
+          "mini": "fotos/nortcomic-2025/mini/2025-04.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2025/2025-05.jpg",
+          "mini": "fotos/nortcomic-2025/mini/2025-05.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2025/2025-06.jpg",
+          "mini": "fotos/nortcomic-2025/mini/2025-06.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2025/2025-07.jpg",
+          "mini": "fotos/nortcomic-2025/mini/2025-07.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2025/2025-08.jpg",
+          "mini": "fotos/nortcomic-2025/mini/2025-08.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2025/2025-09.jpg",
+          "mini": "fotos/nortcomic-2025/mini/2025-09.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2025/2025-10.jpg",
+          "mini": "fotos/nortcomic-2025/mini/2025-10.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2025/2025-11.jpg",
+          "mini": "fotos/nortcomic-2025/mini/2025-11.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2025/2025-12.jpg",
+          "mini": "fotos/nortcomic-2025/mini/2025-12.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2025/2025-13.jpg",
+          "mini": "fotos/nortcomic-2025/mini/2025-13.jpg",
+          "w": 400,
+          "h": 600
+        },
+        {
+          "img": "fotos/nortcomic-2025/2025-14.jpg",
+          "mini": "fotos/nortcomic-2025/mini/2025-14.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2025/2025-15.jpg",
+          "mini": "fotos/nortcomic-2025/mini/2025-15.jpg",
+          "w": 400,
+          "h": 600
+        },
+        {
+          "img": "fotos/nortcomic-2025/2025-16.jpg",
+          "mini": "fotos/nortcomic-2025/mini/2025-16.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2025/2025-17.jpg",
+          "mini": "fotos/nortcomic-2025/mini/2025-17.jpg",
+          "w": 400,
+          "h": 600
+        },
+        {
+          "img": "fotos/nortcomic-2025/2025-18.jpg",
+          "mini": "fotos/nortcomic-2025/mini/2025-18.jpg",
+          "w": 400,
+          "h": 600
+        },
+        {
+          "img": "fotos/nortcomic-2025/2025-19.jpg",
+          "mini": "fotos/nortcomic-2025/mini/2025-19.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2025/2025-20.jpg",
+          "mini": "fotos/nortcomic-2025/mini/2025-20.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2025/2025-21.jpg",
+          "mini": "fotos/nortcomic-2025/mini/2025-21.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2025/2025-22.jpg",
+          "mini": "fotos/nortcomic-2025/mini/2025-22.jpg",
+          "w": 400,
+          "h": 600
+        },
+        {
+          "img": "fotos/nortcomic-2025/2025-23.jpg",
+          "mini": "fotos/nortcomic-2025/mini/2025-23.jpg",
+          "w": 600,
+          "h": 400
+        }
+      ]
+    },
+    {
+      "id": "nortcomic-2024",
+      "nombre": "NortComic 2024",
+      "bajada": "Quinta edición",
+      "fecha": "2024-10-06",
+      "ciudad": "Jesús María, Córdoba",
+      "descripcion": "Una tarde al aire libre con emprendedores, cosplayers, autos y motos clásicas y show en el escenario.",
+      "afiche": "",
+      "fotos": [
+        {
+          "img": "fotos/nortcomic-2024/00_tapa.jpg",
+          "mini": "fotos/nortcomic-2024/mini/00_tapa.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2024/2024-01.jpg",
+          "mini": "fotos/nortcomic-2024/mini/2024-01.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2024/2024-02.jpg",
+          "mini": "fotos/nortcomic-2024/mini/2024-02.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2024/2024-03.jpg",
+          "mini": "fotos/nortcomic-2024/mini/2024-03.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2024/2024-04.jpg",
+          "mini": "fotos/nortcomic-2024/mini/2024-04.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2024/2024-05.jpg",
+          "mini": "fotos/nortcomic-2024/mini/2024-05.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2024/2024-06.jpg",
+          "mini": "fotos/nortcomic-2024/mini/2024-06.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2024/2024-07.jpg",
+          "mini": "fotos/nortcomic-2024/mini/2024-07.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2024/2024-08.jpg",
+          "mini": "fotos/nortcomic-2024/mini/2024-08.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2024/2024-09.jpg",
+          "mini": "fotos/nortcomic-2024/mini/2024-09.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2024/2024-10.jpg",
+          "mini": "fotos/nortcomic-2024/mini/2024-10.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2024/2024-11.jpg",
+          "mini": "fotos/nortcomic-2024/mini/2024-11.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2024/2024-12.jpg",
+          "mini": "fotos/nortcomic-2024/mini/2024-12.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2024/2024-13.jpg",
+          "mini": "fotos/nortcomic-2024/mini/2024-13.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2024/2024-14.jpg",
+          "mini": "fotos/nortcomic-2024/mini/2024-14.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2024/2024-15.jpg",
+          "mini": "fotos/nortcomic-2024/mini/2024-15.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2024/2024-16.jpg",
+          "mini": "fotos/nortcomic-2024/mini/2024-16.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2024/2024-17.jpg",
+          "mini": "fotos/nortcomic-2024/mini/2024-17.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2024/2024-18.jpg",
+          "mini": "fotos/nortcomic-2024/mini/2024-18.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2024/2024-19.jpg",
+          "mini": "fotos/nortcomic-2024/mini/2024-19.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2024/2024-20.jpg",
+          "mini": "fotos/nortcomic-2024/mini/2024-20.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2024/2024-21.jpg",
+          "mini": "fotos/nortcomic-2024/mini/2024-21.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2024/2024-22.jpg",
+          "mini": "fotos/nortcomic-2024/mini/2024-22.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2024/2024-23.jpg",
+          "mini": "fotos/nortcomic-2024/mini/2024-23.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2024/2024-24.jpg",
+          "mini": "fotos/nortcomic-2024/mini/2024-24.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2024/2024-25.jpg",
+          "mini": "fotos/nortcomic-2024/mini/2024-25.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2024/2024-26.jpg",
+          "mini": "fotos/nortcomic-2024/mini/2024-26.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2024/2024-27.jpg",
+          "mini": "fotos/nortcomic-2024/mini/2024-27.jpg",
+          "w": 600,
+          "h": 400
+        }
+      ]
+    },
+    {
+      "id": "nortcomic-2023",
+      "nombre": "NortComic 2023",
+      "bajada": "Cuarta edición",
+      "fecha": "2023-06-01",
+      "fecha_texto": "2023",
+      "ciudad": "Jesús María, Córdoba",
+      "descripcion": "Peleas coreografiadas, dibujo en vivo, puestos de figuras y cómics, bandas y un desfile de cosplay a pleno.",
+      "afiche": "",
+      "fotos": [
+        {
+          "img": "fotos/nortcomic-2023/00_tapa.jpg",
+          "mini": "fotos/nortcomic-2023/mini/00_tapa.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2023/2023-01.jpg",
+          "mini": "fotos/nortcomic-2023/mini/2023-01.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2023/2023-02.jpg",
+          "mini": "fotos/nortcomic-2023/mini/2023-02.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2023/2023-03.jpg",
+          "mini": "fotos/nortcomic-2023/mini/2023-03.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2023/2023-04.jpg",
+          "mini": "fotos/nortcomic-2023/mini/2023-04.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2023/2023-05.jpg",
+          "mini": "fotos/nortcomic-2023/mini/2023-05.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2023/2023-06.jpg",
+          "mini": "fotos/nortcomic-2023/mini/2023-06.jpg",
+          "w": 400,
+          "h": 600
+        },
+        {
+          "img": "fotos/nortcomic-2023/2023-07.jpg",
+          "mini": "fotos/nortcomic-2023/mini/2023-07.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2023/2023-08.jpg",
+          "mini": "fotos/nortcomic-2023/mini/2023-08.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2023/2023-09.jpg",
+          "mini": "fotos/nortcomic-2023/mini/2023-09.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2023/2023-10.jpg",
+          "mini": "fotos/nortcomic-2023/mini/2023-10.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2023/2023-11.jpg",
+          "mini": "fotos/nortcomic-2023/mini/2023-11.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2023/2023-12.jpg",
+          "mini": "fotos/nortcomic-2023/mini/2023-12.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2023/2023-13.jpg",
+          "mini": "fotos/nortcomic-2023/mini/2023-13.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2023/2023-14.jpg",
+          "mini": "fotos/nortcomic-2023/mini/2023-14.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2023/2023-15.jpg",
+          "mini": "fotos/nortcomic-2023/mini/2023-15.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2023/2023-16.jpg",
+          "mini": "fotos/nortcomic-2023/mini/2023-16.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2023/2023-17.jpg",
+          "mini": "fotos/nortcomic-2023/mini/2023-17.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2023/2023-18.jpg",
+          "mini": "fotos/nortcomic-2023/mini/2023-18.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2023/2023-19.jpg",
+          "mini": "fotos/nortcomic-2023/mini/2023-19.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2023/2023-20.jpg",
+          "mini": "fotos/nortcomic-2023/mini/2023-20.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2023/2023-21.jpg",
+          "mini": "fotos/nortcomic-2023/mini/2023-21.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2023/2023-22.jpg",
+          "mini": "fotos/nortcomic-2023/mini/2023-22.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2023/2023-23.jpg",
+          "mini": "fotos/nortcomic-2023/mini/2023-23.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2023/2023-24.jpg",
+          "mini": "fotos/nortcomic-2023/mini/2023-24.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2023/2023-25.jpg",
+          "mini": "fotos/nortcomic-2023/mini/2023-25.jpg",
+          "w": 600,
+          "h": 400
+        }
+      ]
+    },
+    {
+      "id": "nortcomic-2022",
+      "nombre": "NortComic 2022",
+      "bajada": "Tercera edición",
+      "fecha": "2022-06-01",
+      "fecha_texto": "2022",
+      "ciudad": "Jesús María, Córdoba",
+      "descripcion": "Cosplay, sesiones de fotos, artistas, emprendedores y mucha gente en el patio.",
+      "afiche": "",
+      "fotos": [
+        {
+          "img": "fotos/nortcomic-2022/00_tapa.jpg",
+          "mini": "fotos/nortcomic-2022/mini/00_tapa.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2022/2022-01.jpg",
+          "mini": "fotos/nortcomic-2022/mini/2022-01.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2022/2022-02.jpg",
+          "mini": "fotos/nortcomic-2022/mini/2022-02.jpg",
+          "w": 400,
+          "h": 600
+        },
+        {
+          "img": "fotos/nortcomic-2022/2022-03.jpg",
+          "mini": "fotos/nortcomic-2022/mini/2022-03.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2022/2022-04.jpg",
+          "mini": "fotos/nortcomic-2022/mini/2022-04.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2022/2022-05.jpg",
+          "mini": "fotos/nortcomic-2022/mini/2022-05.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2022/2022-06.jpg",
+          "mini": "fotos/nortcomic-2022/mini/2022-06.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2022/2022-07.jpg",
+          "mini": "fotos/nortcomic-2022/mini/2022-07.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2022/2022-08.jpg",
+          "mini": "fotos/nortcomic-2022/mini/2022-08.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2022/2022-09.jpg",
+          "mini": "fotos/nortcomic-2022/mini/2022-09.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2022/2022-10.jpg",
+          "mini": "fotos/nortcomic-2022/mini/2022-10.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2022/2022-11.jpg",
+          "mini": "fotos/nortcomic-2022/mini/2022-11.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2022/2022-12.jpg",
+          "mini": "fotos/nortcomic-2022/mini/2022-12.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2022/2022-13.jpg",
+          "mini": "fotos/nortcomic-2022/mini/2022-13.jpg",
+          "w": 400,
+          "h": 600
+        },
+        {
+          "img": "fotos/nortcomic-2022/2022-14.jpg",
+          "mini": "fotos/nortcomic-2022/mini/2022-14.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2022/2022-15.jpg",
+          "mini": "fotos/nortcomic-2022/mini/2022-15.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2022/2022-16.jpg",
+          "mini": "fotos/nortcomic-2022/mini/2022-16.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2022/2022-17.jpg",
+          "mini": "fotos/nortcomic-2022/mini/2022-17.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2022/2022-18.jpg",
+          "mini": "fotos/nortcomic-2022/mini/2022-18.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2022/2022-19.jpg",
+          "mini": "fotos/nortcomic-2022/mini/2022-19.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2022/2022-20.jpg",
+          "mini": "fotos/nortcomic-2022/mini/2022-20.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2022/2022-21.jpg",
+          "mini": "fotos/nortcomic-2022/mini/2022-21.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2022/2022-22.jpg",
+          "mini": "fotos/nortcomic-2022/mini/2022-22.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2022/2022-23.jpg",
+          "mini": "fotos/nortcomic-2022/mini/2022-23.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2022/2022-24.jpg",
+          "mini": "fotos/nortcomic-2022/mini/2022-24.jpg",
+          "w": 600,
+          "h": 401
+        },
+        {
+          "img": "fotos/nortcomic-2022/2022-25.jpg",
+          "mini": "fotos/nortcomic-2022/mini/2022-25.jpg",
+          "w": 600,
+          "h": 401
+        }
+      ]
+    },
+    {
+      "id": "nortcomic-2021",
+      "nombre": "NortComic 2021",
+      "bajada": "Segunda edición",
+      "fecha": "2021-10-16",
+      "ciudad": "Jesús María, Córdoba",
+      "descripcion": "La vuelta después de la pandemia: al aire libre, con barbijo y con el primer gran desfile de cosplayers.",
+      "afiche": "",
+      "fotos": [
+        {
+          "img": "fotos/nortcomic-2021/00_tapa.jpg",
+          "mini": "fotos/nortcomic-2021/mini/00_tapa.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2021/2021-01.jpg",
+          "mini": "fotos/nortcomic-2021/mini/2021-01.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2021/2021-02.jpg",
+          "mini": "fotos/nortcomic-2021/mini/2021-02.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2021/2021-03.jpg",
+          "mini": "fotos/nortcomic-2021/mini/2021-03.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2021/2021-04.jpg",
+          "mini": "fotos/nortcomic-2021/mini/2021-04.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2021/2021-05.jpg",
+          "mini": "fotos/nortcomic-2021/mini/2021-05.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2021/2021-06.jpg",
+          "mini": "fotos/nortcomic-2021/mini/2021-06.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2021/2021-07.jpg",
+          "mini": "fotos/nortcomic-2021/mini/2021-07.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2021/2021-08.jpg",
+          "mini": "fotos/nortcomic-2021/mini/2021-08.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2021/2021-09.jpg",
+          "mini": "fotos/nortcomic-2021/mini/2021-09.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2021/2021-10.jpg",
+          "mini": "fotos/nortcomic-2021/mini/2021-10.jpg",
+          "w": 400,
+          "h": 600
+        },
+        {
+          "img": "fotos/nortcomic-2021/2021-11.jpg",
+          "mini": "fotos/nortcomic-2021/mini/2021-11.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2021/2021-12.jpg",
+          "mini": "fotos/nortcomic-2021/mini/2021-12.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2021/2021-13.jpg",
+          "mini": "fotos/nortcomic-2021/mini/2021-13.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2021/2021-14.jpg",
+          "mini": "fotos/nortcomic-2021/mini/2021-14.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2021/2021-15.jpg",
+          "mini": "fotos/nortcomic-2021/mini/2021-15.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2021/2021-16.jpg",
+          "mini": "fotos/nortcomic-2021/mini/2021-16.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2021/2021-17.jpg",
+          "mini": "fotos/nortcomic-2021/mini/2021-17.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2021/2021-18.jpg",
+          "mini": "fotos/nortcomic-2021/mini/2021-18.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2021/2021-19.jpg",
+          "mini": "fotos/nortcomic-2021/mini/2021-19.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2021/2021-20.jpg",
+          "mini": "fotos/nortcomic-2021/mini/2021-20.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2021/2021-21.jpg",
+          "mini": "fotos/nortcomic-2021/mini/2021-21.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2021/2021-22.jpg",
+          "mini": "fotos/nortcomic-2021/mini/2021-22.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2021/2021-23.jpg",
+          "mini": "fotos/nortcomic-2021/mini/2021-23.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/nortcomic-2021/2021-24.jpg",
+          "mini": "fotos/nortcomic-2021/mini/2021-24.jpg",
+          "w": 600,
+          "h": 400
+        }
+      ]
+    },
+    {
+      "id": "nortcomic-2019",
+      "nombre": "NortComic 2019",
+      "bajada": "La primera edición",
+      "fecha": "2019-09-15",
+      "ciudad": "Jesús María, Córdoba",
+      "descripcion": "Donde empezó todo: stands, juegos, cosplay, charlas y premiación.",
+      "afiche": "",
+      "fotos": [
+        {
+          "img": "fotos/nortcomic-2019/00_tapa.jpg",
+          "mini": "fotos/nortcomic-2019/mini/00_tapa.jpg",
+          "w": 600,
+          "h": 450
+        },
+        {
+          "img": "fotos/nortcomic-2019/2019-01.jpg",
+          "mini": "fotos/nortcomic-2019/mini/2019-01.jpg",
+          "w": 600,
+          "h": 450
+        },
+        {
+          "img": "fotos/nortcomic-2019/2019-02.jpg",
+          "mini": "fotos/nortcomic-2019/mini/2019-02.jpg",
+          "w": 600,
+          "h": 450
+        },
+        {
+          "img": "fotos/nortcomic-2019/2019-03.jpg",
+          "mini": "fotos/nortcomic-2019/mini/2019-03.jpg",
+          "w": 600,
+          "h": 450
+        },
+        {
+          "img": "fotos/nortcomic-2019/2019-04.jpg",
+          "mini": "fotos/nortcomic-2019/mini/2019-04.jpg",
+          "w": 600,
+          "h": 450
+        },
+        {
+          "img": "fotos/nortcomic-2019/2019-05.jpg",
+          "mini": "fotos/nortcomic-2019/mini/2019-05.jpg",
+          "w": 600,
+          "h": 398
+        },
+        {
+          "img": "fotos/nortcomic-2019/2019-06.jpg",
+          "mini": "fotos/nortcomic-2019/mini/2019-06.jpg",
+          "w": 600,
+          "h": 450
+        },
+        {
+          "img": "fotos/nortcomic-2019/2019-07.jpg",
+          "mini": "fotos/nortcomic-2019/mini/2019-07.jpg",
+          "w": 600,
+          "h": 450
+        },
+        {
+          "img": "fotos/nortcomic-2019/2019-08.jpg",
+          "mini": "fotos/nortcomic-2019/mini/2019-08.jpg",
+          "w": 600,
+          "h": 450
+        },
+        {
+          "img": "fotos/nortcomic-2019/2019-09.jpg",
+          "mini": "fotos/nortcomic-2019/mini/2019-09.jpg",
+          "w": 600,
+          "h": 450
+        },
+        {
+          "img": "fotos/nortcomic-2019/2019-10.jpg",
+          "mini": "fotos/nortcomic-2019/mini/2019-10.jpg",
+          "w": 600,
+          "h": 398
+        },
+        {
+          "img": "fotos/nortcomic-2019/2019-11.jpg",
+          "mini": "fotos/nortcomic-2019/mini/2019-11.jpg",
+          "w": 600,
+          "h": 450
+        },
+        {
+          "img": "fotos/nortcomic-2019/2019-12.jpg",
+          "mini": "fotos/nortcomic-2019/mini/2019-12.jpg",
+          "w": 600,
+          "h": 450
+        },
+        {
+          "img": "fotos/nortcomic-2019/2019-13.jpg",
+          "mini": "fotos/nortcomic-2019/mini/2019-13.jpg",
+          "w": 600,
+          "h": 398
+        },
+        {
+          "img": "fotos/nortcomic-2019/2019-14.jpg",
+          "mini": "fotos/nortcomic-2019/mini/2019-14.jpg",
+          "w": 600,
+          "h": 398
+        },
+        {
+          "img": "fotos/nortcomic-2019/2019-15.jpg",
+          "mini": "fotos/nortcomic-2019/mini/2019-15.jpg",
+          "w": 600,
+          "h": 398
+        },
+        {
+          "img": "fotos/nortcomic-2019/2019-16.jpg",
+          "mini": "fotos/nortcomic-2019/mini/2019-16.jpg",
+          "w": 600,
+          "h": 450
+        },
+        {
+          "img": "fotos/nortcomic-2019/2019-17.jpg",
+          "mini": "fotos/nortcomic-2019/mini/2019-17.jpg",
+          "w": 600,
+          "h": 450
+        },
+        {
+          "img": "fotos/nortcomic-2019/2019-18.jpg",
+          "mini": "fotos/nortcomic-2019/mini/2019-18.jpg",
+          "w": 600,
+          "h": 398
+        },
+        {
+          "img": "fotos/nortcomic-2019/2019-19.jpg",
+          "mini": "fotos/nortcomic-2019/mini/2019-19.jpg",
+          "w": 600,
+          "h": 398
+        },
+        {
+          "img": "fotos/nortcomic-2019/2019-20.jpg",
+          "mini": "fotos/nortcomic-2019/mini/2019-20.jpg",
+          "w": 600,
+          "h": 398
+        },
+        {
+          "img": "fotos/nortcomic-2019/2019-21.jpg",
+          "mini": "fotos/nortcomic-2019/mini/2019-21.jpg",
+          "w": 600,
+          "h": 450
+        },
+        {
+          "img": "fotos/nortcomic-2019/2019-22.jpg",
+          "mini": "fotos/nortcomic-2019/mini/2019-22.jpg",
+          "w": 600,
+          "h": 450
+        },
+        {
+          "img": "fotos/nortcomic-2019/2019-23.jpg",
+          "mini": "fotos/nortcomic-2019/mini/2019-23.jpg",
+          "w": 600,
+          "h": 398
+        },
+        {
+          "img": "fotos/nortcomic-2019/2019-24.jpg",
+          "mini": "fotos/nortcomic-2019/mini/2019-24.jpg",
+          "w": 600,
+          "h": 450
+        }
+      ]
+    }
+  ]
+}
