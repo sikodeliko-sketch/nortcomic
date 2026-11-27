@@ -335,7 +335,128 @@
       "ciudad": "Jesús María, Córdoba",
       "descripcion": "",
       "afiche": "",
-      "fotos": []
+      "fotos": [
+        {
+          "img": "fotos/horrorama-2026/horrorama-01.jpg",
+          "mini": "fotos/horrorama-2026/mini/horrorama-01.jpg",
+          "w": 400,
+          "h": 600
+        },
+        {
+          "img": "fotos/horrorama-2026/horrorama-02.jpg",
+          "mini": "fotos/horrorama-2026/mini/horrorama-02.jpg",
+          "w": 400,
+          "h": 600
+        },
+        {
+          "img": "fotos/horrorama-2026/horrorama-03.jpg",
+          "mini": "fotos/horrorama-2026/mini/horrorama-03.jpg",
+          "w": 400,
+          "h": 600
+        },
+        {
+          "img": "fotos/horrorama-2026/horrorama-04.jpg",
+          "mini": "fotos/horrorama-2026/mini/horrorama-04.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/horrorama-2026/horrorama-05.jpg",
+          "mini": "fotos/horrorama-2026/mini/horrorama-05.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/horrorama-2026/horrorama-06.jpg",
+          "mini": "fotos/horrorama-2026/mini/horrorama-06.jpg",
+          "w": 400,
+          "h": 600
+        },
+        {
+          "img": "fotos/horrorama-2026/horrorama-07.jpg",
+          "mini": "fotos/horrorama-2026/mini/horrorama-07.jpg",
+          "w": 400,
+          "h": 600
+        },
+        {
+          "img": "fotos/horrorama-2026/horrorama-08.jpg",
+          "mini": "fotos/horrorama-2026/mini/horrorama-08.jpg",
+          "w": 400,
+          "h": 600
+        },
+        {
+          "img": "fotos/horrorama-2026/horrorama-09.jpg",
+          "mini": "fotos/horrorama-2026/mini/horrorama-09.jpg",
+          "w": 400,
+          "h": 600
+        },
+        {
+          "img": "fotos/horrorama-2026/horrorama-10.jpg",
+          "mini": "fotos/horrorama-2026/mini/horrorama-10.jpg",
+          "w": 400,
+          "h": 600
+        },
+        {
+          "img": "fotos/horrorama-2026/horrorama-11.jpg",
+          "mini": "fotos/horrorama-2026/mini/horrorama-11.jpg",
+          "w": 400,
+          "h": 600
+        },
+        {
+          "img": "fotos/horrorama-2026/horrorama-12.jpg",
+          "mini": "fotos/horrorama-2026/mini/horrorama-12.jpg",
+          "w": 400,
+          "h": 600
+        },
+        {
+          "img": "fotos/horrorama-2026/horrorama-13.jpg",
+          "mini": "fotos/horrorama-2026/mini/horrorama-13.jpg",
+          "w": 400,
+          "h": 600
+        },
+        {
+          "img": "fotos/horrorama-2026/horrorama-14.jpg",
+          "mini": "fotos/horrorama-2026/mini/horrorama-14.jpg",
+          "w": 400,
+          "h": 600
+        },
+        {
+          "img": "fotos/horrorama-2026/horrorama-15.jpg",
+          "mini": "fotos/horrorama-2026/mini/horrorama-15.jpg",
+          "w": 400,
+          "h": 600
+        },
+        {
+          "img": "fotos/horrorama-2026/horrorama-16.jpg",
+          "mini": "fotos/horrorama-2026/mini/horrorama-16.jpg",
+          "w": 400,
+          "h": 600
+        },
+        {
+          "img": "fotos/horrorama-2026/horrorama-17.jpg",
+          "mini": "fotos/horrorama-2026/mini/horrorama-17.jpg",
+          "w": 400,
+          "h": 600
+        },
+        {
+          "img": "fotos/horrorama-2026/horrorama-18.jpg",
+          "mini": "fotos/horrorama-2026/mini/horrorama-18.jpg",
+          "w": 400,
+          "h": 600
+        },
+        {
+          "img": "fotos/horrorama-2026/horrorama-19.jpg",
+          "mini": "fotos/horrorama-2026/mini/horrorama-19.jpg",
+          "w": 600,
+          "h": 400
+        },
+        {
+          "img": "fotos/horrorama-2026/horrorama-20.jpg",
+          "mini": "fotos/horrorama-2026/mini/horrorama-20.jpg",
+          "w": 400,
+          "h": 600
+        }
+      ]
     },
     {
       "id": "frikorama",
