@@ -80,28 +80,22 @@
       "afiche": "",
       "fotos": [
         {
-          "img": "fotos/nortcomic-2025/00_tapa.jpg",
-          "mini": "fotos/nortcomic-2025/mini/00_tapa.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
           "img": "fotos/nortcomic-2025/2025-01.jpg",
           "mini": "fotos/nortcomic-2025/mini/2025-01.jpg",
-          "w": 600,
-          "h": 400
+          "w": 400,
+          "h": 600
         },
         {
           "img": "fotos/nortcomic-2025/2025-02.jpg",
           "mini": "fotos/nortcomic-2025/mini/2025-02.jpg",
-          "w": 600,
-          "h": 400
+          "w": 400,
+          "h": 600
         },
         {
           "img": "fotos/nortcomic-2025/2025-03.jpg",
           "mini": "fotos/nortcomic-2025/mini/2025-03.jpg",
-          "w": 400,
-          "h": 600
+          "w": 600,
+          "h": 400
         },
         {
           "img": "fotos/nortcomic-2025/2025-04.jpg",
@@ -112,8 +106,8 @@
         {
           "img": "fotos/nortcomic-2025/2025-05.jpg",
           "mini": "fotos/nortcomic-2025/mini/2025-05.jpg",
-          "w": 600,
-          "h": 400
+          "w": 400,
+          "h": 600
         },
         {
           "img": "fotos/nortcomic-2025/2025-06.jpg",
@@ -136,92 +130,8 @@
         {
           "img": "fotos/nortcomic-2025/2025-09.jpg",
           "mini": "fotos/nortcomic-2025/mini/2025-09.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2025/2025-10.jpg",
-          "mini": "fotos/nortcomic-2025/mini/2025-10.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2025/2025-11.jpg",
-          "mini": "fotos/nortcomic-2025/mini/2025-11.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2025/2025-12.jpg",
-          "mini": "fotos/nortcomic-2025/mini/2025-12.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2025/2025-13.jpg",
-          "mini": "fotos/nortcomic-2025/mini/2025-13.jpg",
           "w": 400,
           "h": 600
-        },
-        {
-          "img": "fotos/nortcomic-2025/2025-14.jpg",
-          "mini": "fotos/nortcomic-2025/mini/2025-14.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2025/2025-15.jpg",
-          "mini": "fotos/nortcomic-2025/mini/2025-15.jpg",
-          "w": 400,
-          "h": 600
-        },
-        {
-          "img": "fotos/nortcomic-2025/2025-16.jpg",
-          "mini": "fotos/nortcomic-2025/mini/2025-16.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2025/2025-17.jpg",
-          "mini": "fotos/nortcomic-2025/mini/2025-17.jpg",
-          "w": 400,
-          "h": 600
-        },
-        {
-          "img": "fotos/nortcomic-2025/2025-18.jpg",
-          "mini": "fotos/nortcomic-2025/mini/2025-18.jpg",
-          "w": 400,
-          "h": 600
-        },
-        {
-          "img": "fotos/nortcomic-2025/2025-19.jpg",
-          "mini": "fotos/nortcomic-2025/mini/2025-19.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2025/2025-20.jpg",
-          "mini": "fotos/nortcomic-2025/mini/2025-20.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2025/2025-21.jpg",
-          "mini": "fotos/nortcomic-2025/mini/2025-21.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2025/2025-22.jpg",
-          "mini": "fotos/nortcomic-2025/mini/2025-22.jpg",
-          "w": 400,
-          "h": 600
-        },
-        {
-          "img": "fotos/nortcomic-2025/2025-23.jpg",
-          "mini": "fotos/nortcomic-2025/mini/2025-23.jpg",
-          "w": 600,
-          "h": 400
         }
       ]
     },
@@ -234,12 +144,6 @@
       "descripcion": "Una tarde al aire libre con emprendedores, cosplayers, autos y motos clásicas y show en el escenario.",
       "afiche": "",
       "fotos": [
-        {
-          "img": "fotos/nortcomic-2024/00_tapa.jpg",
-          "mini": "fotos/nortcomic-2024/mini/00_tapa.jpg",
-          "w": 600,
-          "h": 400
-        },
         {
           "img": "fotos/nortcomic-2024/2024-01.jpg",
           "mini": "fotos/nortcomic-2024/mini/2024-01.jpg",
@@ -329,78 +233,6 @@
           "mini": "fotos/nortcomic-2024/mini/2024-15.jpg",
           "w": 600,
           "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2024/2024-16.jpg",
-          "mini": "fotos/nortcomic-2024/mini/2024-16.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2024/2024-17.jpg",
-          "mini": "fotos/nortcomic-2024/mini/2024-17.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2024/2024-18.jpg",
-          "mini": "fotos/nortcomic-2024/mini/2024-18.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2024/2024-19.jpg",
-          "mini": "fotos/nortcomic-2024/mini/2024-19.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2024/2024-20.jpg",
-          "mini": "fotos/nortcomic-2024/mini/2024-20.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2024/2024-21.jpg",
-          "mini": "fotos/nortcomic-2024/mini/2024-21.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2024/2024-22.jpg",
-          "mini": "fotos/nortcomic-2024/mini/2024-22.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2024/2024-23.jpg",
-          "mini": "fotos/nortcomic-2024/mini/2024-23.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2024/2024-24.jpg",
-          "mini": "fotos/nortcomic-2024/mini/2024-24.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2024/2024-25.jpg",
-          "mini": "fotos/nortcomic-2024/mini/2024-25.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2024/2024-26.jpg",
-          "mini": "fotos/nortcomic-2024/mini/2024-26.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2024/2024-27.jpg",
-          "mini": "fotos/nortcomic-2024/mini/2024-27.jpg",
-          "w": 600,
-          "h": 400
         }
       ]
     },
@@ -415,12 +247,6 @@
       "afiche": "",
       "fotos": [
         {
-          "img": "fotos/nortcomic-2023/00_tapa.jpg",
-          "mini": "fotos/nortcomic-2023/mini/00_tapa.jpg",
-          "w": 600,
-          "h": 401
-        },
-        {
           "img": "fotos/nortcomic-2023/2023-01.jpg",
           "mini": "fotos/nortcomic-2023/mini/2023-01.jpg",
           "w": 600,
@@ -429,8 +255,8 @@
         {
           "img": "fotos/nortcomic-2023/2023-02.jpg",
           "mini": "fotos/nortcomic-2023/mini/2023-02.jpg",
-          "w": 600,
-          "h": 401
+          "w": 400,
+          "h": 600
         },
         {
           "img": "fotos/nortcomic-2023/2023-03.jpg",
@@ -478,13 +304,13 @@
           "img": "fotos/nortcomic-2023/2023-10.jpg",
           "mini": "fotos/nortcomic-2023/mini/2023-10.jpg",
           "w": 600,
-          "h": 401
+          "h": 400
         },
         {
           "img": "fotos/nortcomic-2023/2023-11.jpg",
           "mini": "fotos/nortcomic-2023/mini/2023-11.jpg",
           "w": 600,
-          "h": 401
+          "h": 400
         },
         {
           "img": "fotos/nortcomic-2023/2023-12.jpg",
@@ -509,66 +335,6 @@
           "mini": "fotos/nortcomic-2023/mini/2023-15.jpg",
           "w": 600,
           "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2023/2023-16.jpg",
-          "mini": "fotos/nortcomic-2023/mini/2023-16.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2023/2023-17.jpg",
-          "mini": "fotos/nortcomic-2023/mini/2023-17.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2023/2023-18.jpg",
-          "mini": "fotos/nortcomic-2023/mini/2023-18.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2023/2023-19.jpg",
-          "mini": "fotos/nortcomic-2023/mini/2023-19.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2023/2023-20.jpg",
-          "mini": "fotos/nortcomic-2023/mini/2023-20.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2023/2023-21.jpg",
-          "mini": "fotos/nortcomic-2023/mini/2023-21.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2023/2023-22.jpg",
-          "mini": "fotos/nortcomic-2023/mini/2023-22.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2023/2023-23.jpg",
-          "mini": "fotos/nortcomic-2023/mini/2023-23.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2023/2023-24.jpg",
-          "mini": "fotos/nortcomic-2023/mini/2023-24.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2023/2023-25.jpg",
-          "mini": "fotos/nortcomic-2023/mini/2023-25.jpg",
-          "w": 600,
-          "h": 400
         }
       ]
     },
@@ -583,22 +349,16 @@
       "afiche": "",
       "fotos": [
         {
-          "img": "fotos/nortcomic-2022/00_tapa.jpg",
-          "mini": "fotos/nortcomic-2022/mini/00_tapa.jpg",
-          "w": 600,
-          "h": 401
-        },
-        {
           "img": "fotos/nortcomic-2022/2022-01.jpg",
           "mini": "fotos/nortcomic-2022/mini/2022-01.jpg",
           "w": 600,
-          "h": 401
+          "h": 600
         },
         {
           "img": "fotos/nortcomic-2022/2022-02.jpg",
           "mini": "fotos/nortcomic-2022/mini/2022-02.jpg",
-          "w": 400,
-          "h": 600
+          "w": 600,
+          "h": 401
         },
         {
           "img": "fotos/nortcomic-2022/2022-03.jpg",
@@ -645,96 +405,12 @@
         {
           "img": "fotos/nortcomic-2022/2022-10.jpg",
           "mini": "fotos/nortcomic-2022/mini/2022-10.jpg",
-          "w": 600,
-          "h": 401
-        },
-        {
-          "img": "fotos/nortcomic-2022/2022-11.jpg",
-          "mini": "fotos/nortcomic-2022/mini/2022-11.jpg",
-          "w": 600,
-          "h": 401
-        },
-        {
-          "img": "fotos/nortcomic-2022/2022-12.jpg",
-          "mini": "fotos/nortcomic-2022/mini/2022-12.jpg",
-          "w": 600,
-          "h": 401
-        },
-        {
-          "img": "fotos/nortcomic-2022/2022-13.jpg",
-          "mini": "fotos/nortcomic-2022/mini/2022-13.jpg",
           "w": 400,
           "h": 600
         },
         {
-          "img": "fotos/nortcomic-2022/2022-14.jpg",
-          "mini": "fotos/nortcomic-2022/mini/2022-14.jpg",
-          "w": 600,
-          "h": 401
-        },
-        {
-          "img": "fotos/nortcomic-2022/2022-15.jpg",
-          "mini": "fotos/nortcomic-2022/mini/2022-15.jpg",
-          "w": 600,
-          "h": 401
-        },
-        {
-          "img": "fotos/nortcomic-2022/2022-16.jpg",
-          "mini": "fotos/nortcomic-2022/mini/2022-16.jpg",
-          "w": 600,
-          "h": 401
-        },
-        {
-          "img": "fotos/nortcomic-2022/2022-17.jpg",
-          "mini": "fotos/nortcomic-2022/mini/2022-17.jpg",
-          "w": 600,
-          "h": 401
-        },
-        {
-          "img": "fotos/nortcomic-2022/2022-18.jpg",
-          "mini": "fotos/nortcomic-2022/mini/2022-18.jpg",
-          "w": 600,
-          "h": 401
-        },
-        {
-          "img": "fotos/nortcomic-2022/2022-19.jpg",
-          "mini": "fotos/nortcomic-2022/mini/2022-19.jpg",
-          "w": 600,
-          "h": 401
-        },
-        {
-          "img": "fotos/nortcomic-2022/2022-20.jpg",
-          "mini": "fotos/nortcomic-2022/mini/2022-20.jpg",
-          "w": 600,
-          "h": 401
-        },
-        {
-          "img": "fotos/nortcomic-2022/2022-21.jpg",
-          "mini": "fotos/nortcomic-2022/mini/2022-21.jpg",
-          "w": 600,
-          "h": 401
-        },
-        {
-          "img": "fotos/nortcomic-2022/2022-22.jpg",
-          "mini": "fotos/nortcomic-2022/mini/2022-22.jpg",
-          "w": 600,
-          "h": 401
-        },
-        {
-          "img": "fotos/nortcomic-2022/2022-23.jpg",
-          "mini": "fotos/nortcomic-2022/mini/2022-23.jpg",
-          "w": 600,
-          "h": 401
-        },
-        {
-          "img": "fotos/nortcomic-2022/2022-24.jpg",
-          "mini": "fotos/nortcomic-2022/mini/2022-24.jpg",
-          "w": 600,
-          "h": 401
-        },
-        {
-          "img": "fotos/nortcomic-2022/2022-25.jpg",
-          "mini": "fotos/nortcomic-2022/mini/2022-25.jpg",
+          "img": "fotos/nortcomic-2022/2022-11.jpg",
+          "mini": "fotos/nortcomic-2022/mini/2022-11.jpg",
           "w": 600,
           "h": 401
         }
@@ -750,16 +426,10 @@
       "afiche": "",
       "fotos": [
         {
-          "img": "fotos/nortcomic-2021/00_tapa.jpg",
-          "mini": "fotos/nortcomic-2021/mini/00_tapa.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
           "img": "fotos/nortcomic-2021/2021-01.jpg",
           "mini": "fotos/nortcomic-2021/mini/2021-01.jpg",
-          "w": 600,
-          "h": 400
+          "w": 400,
+          "h": 600
         },
         {
           "img": "fotos/nortcomic-2021/2021-02.jpg",
@@ -824,80 +494,20 @@
         {
           "img": "fotos/nortcomic-2021/2021-12.jpg",
           "mini": "fotos/nortcomic-2021/mini/2021-12.jpg",
-          "w": 600,
-          "h": 400
+          "w": 400,
+          "h": 600
         },
         {
           "img": "fotos/nortcomic-2021/2021-13.jpg",
           "mini": "fotos/nortcomic-2021/mini/2021-13.jpg",
-          "w": 600,
-          "h": 400
+          "w": 400,
+          "h": 600
         },
         {
           "img": "fotos/nortcomic-2021/2021-14.jpg",
           "mini": "fotos/nortcomic-2021/mini/2021-14.jpg",
           "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2021/2021-15.jpg",
-          "mini": "fotos/nortcomic-2021/mini/2021-15.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2021/2021-16.jpg",
-          "mini": "fotos/nortcomic-2021/mini/2021-16.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2021/2021-17.jpg",
-          "mini": "fotos/nortcomic-2021/mini/2021-17.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2021/2021-18.jpg",
-          "mini": "fotos/nortcomic-2021/mini/2021-18.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2021/2021-19.jpg",
-          "mini": "fotos/nortcomic-2021/mini/2021-19.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2021/2021-20.jpg",
-          "mini": "fotos/nortcomic-2021/mini/2021-20.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2021/2021-21.jpg",
-          "mini": "fotos/nortcomic-2021/mini/2021-21.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2021/2021-22.jpg",
-          "mini": "fotos/nortcomic-2021/mini/2021-22.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2021/2021-23.jpg",
-          "mini": "fotos/nortcomic-2021/mini/2021-23.jpg",
-          "w": 600,
-          "h": 400
-        },
-        {
-          "img": "fotos/nortcomic-2021/2021-24.jpg",
-          "mini": "fotos/nortcomic-2021/mini/2021-24.jpg",
-          "w": 600,
-          "h": 400
+          "h": 338
         }
       ]
     },
@@ -910,12 +520,6 @@
       "descripcion": "Donde empezó todo: stands, juegos, cosplay, charlas y premiación.",
       "afiche": "",
       "fotos": [
-        {
-          "img": "fotos/nortcomic-2019/00_tapa.jpg",
-          "mini": "fotos/nortcomic-2019/mini/00_tapa.jpg",
-          "w": 600,
-          "h": 450
-        },
         {
           "img": "fotos/nortcomic-2019/2019-01.jpg",
           "mini": "fotos/nortcomic-2019/mini/2019-01.jpg",
@@ -944,7 +548,7 @@
           "img": "fotos/nortcomic-2019/2019-05.jpg",
           "mini": "fotos/nortcomic-2019/mini/2019-05.jpg",
           "w": 600,
-          "h": 398
+          "h": 450
         },
         {
           "img": "fotos/nortcomic-2019/2019-06.jpg",
@@ -962,103 +566,31 @@
           "img": "fotos/nortcomic-2019/2019-08.jpg",
           "mini": "fotos/nortcomic-2019/mini/2019-08.jpg",
           "w": 600,
-          "h": 450
+          "h": 398
         },
         {
           "img": "fotos/nortcomic-2019/2019-09.jpg",
           "mini": "fotos/nortcomic-2019/mini/2019-09.jpg",
-          "w": 600,
-          "h": 450
+          "w": 397,
+          "h": 600
         },
         {
           "img": "fotos/nortcomic-2019/2019-10.jpg",
           "mini": "fotos/nortcomic-2019/mini/2019-10.jpg",
-          "w": 600,
-          "h": 398
+          "w": 397,
+          "h": 600
         },
         {
           "img": "fotos/nortcomic-2019/2019-11.jpg",
           "mini": "fotos/nortcomic-2019/mini/2019-11.jpg",
           "w": 600,
-          "h": 450
+          "h": 398
         },
         {
           "img": "fotos/nortcomic-2019/2019-12.jpg",
           "mini": "fotos/nortcomic-2019/mini/2019-12.jpg",
-          "w": 600,
-          "h": 450
-        },
-        {
-          "img": "fotos/nortcomic-2019/2019-13.jpg",
-          "mini": "fotos/nortcomic-2019/mini/2019-13.jpg",
-          "w": 600,
-          "h": 398
-        },
-        {
-          "img": "fotos/nortcomic-2019/2019-14.jpg",
-          "mini": "fotos/nortcomic-2019/mini/2019-14.jpg",
-          "w": 600,
-          "h": 398
-        },
-        {
-          "img": "fotos/nortcomic-2019/2019-15.jpg",
-          "mini": "fotos/nortcomic-2019/mini/2019-15.jpg",
-          "w": 600,
-          "h": 398
-        },
-        {
-          "img": "fotos/nortcomic-2019/2019-16.jpg",
-          "mini": "fotos/nortcomic-2019/mini/2019-16.jpg",
-          "w": 600,
-          "h": 450
-        },
-        {
-          "img": "fotos/nortcomic-2019/2019-17.jpg",
-          "mini": "fotos/nortcomic-2019/mini/2019-17.jpg",
-          "w": 600,
-          "h": 450
-        },
-        {
-          "img": "fotos/nortcomic-2019/2019-18.jpg",
-          "mini": "fotos/nortcomic-2019/mini/2019-18.jpg",
-          "w": 600,
-          "h": 398
-        },
-        {
-          "img": "fotos/nortcomic-2019/2019-19.jpg",
-          "mini": "fotos/nortcomic-2019/mini/2019-19.jpg",
-          "w": 600,
-          "h": 398
-        },
-        {
-          "img": "fotos/nortcomic-2019/2019-20.jpg",
-          "mini": "fotos/nortcomic-2019/mini/2019-20.jpg",
-          "w": 600,
-          "h": 398
-        },
-        {
-          "img": "fotos/nortcomic-2019/2019-21.jpg",
-          "mini": "fotos/nortcomic-2019/mini/2019-21.jpg",
-          "w": 600,
-          "h": 450
-        },
-        {
-          "img": "fotos/nortcomic-2019/2019-22.jpg",
-          "mini": "fotos/nortcomic-2019/mini/2019-22.jpg",
-          "w": 600,
-          "h": 450
-        },
-        {
-          "img": "fotos/nortcomic-2019/2019-23.jpg",
-          "mini": "fotos/nortcomic-2019/mini/2019-23.jpg",
-          "w": 600,
-          "h": 398
-        },
-        {
-          "img": "fotos/nortcomic-2019/2019-24.jpg",
-          "mini": "fotos/nortcomic-2019/mini/2019-24.jpg",
-          "w": 600,
-          "h": 450
+          "w": 397,
+          "h": 600
         }
       ]
     }
