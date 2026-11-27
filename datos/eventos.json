@@ -2645,6 +2645,18 @@
           "h": 398
         }
       ]
+    },
+    {
+      "id": "movidas-varias",
+      "nombre": "Movidas Varias",
+      "bajada": "",
+      "fecha": "2018-01-01",
+      "fecha_texto": "",
+      "lugar": "",
+      "ciudad": "Jesús María, Córdoba",
+      "descripcion": "Otras juntadas, salidas y movidas de la comunidad NortComic.",
+      "afiche": "",
+      "fotos": []
     }
   ]
 }
