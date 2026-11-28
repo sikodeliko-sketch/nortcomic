@@ -123,7 +123,7 @@
   function mostrarAlbum(id){
     const ev = datos.eventos.find(e => e.id === id);
     if (!ev){ location.hash = '#galeria'; return; }
-    $('proximo').hidden = true; $('galeria').hidden = true; $('album').hidden = false;
+    $('proximo').hidden = true; $('galeria').hidden = true; $('mensajes').hidden = true; $('album').hidden = false;
     $('albumTitulo').textContent = ev.nombre;
     $('albumDatos').textContent = [fechaLarga(ev), ev.lugar, ev.ciudad].filter(Boolean).join(' · ');
     $('albumTexto').textContent = ev.descripcion || '';
@@ -139,7 +139,7 @@
     window.scrollTo(0, 0);
   }
   function mostrarInicio(){
-    $('proximo').hidden = false; $('galeria').hidden = false; $('album').hidden = true;
+    $('proximo').hidden = false; $('galeria').hidden = false; $('mensajes').hidden = false; $('album').hidden = true;
   }
   function ruta(){
     const h = decodeURIComponent(location.hash || '');
@@ -184,6 +184,22 @@
     if (x0 === null) return;
     const dx = e.changedTouches[0].clientX - x0; x0 = null;
     if (Math.abs(dx) > 50) abrirVisor(indiceVisor + (dx < 0 ? 1 : -1));
+  });
+
+  // ---------- mensajes ----------
+  const MAIL = 'nortcomic@gmail.com';
+  $('formMensaje').addEventListener('submit', e => {
+    e.preventDefault();
+    const nombre = $('msjNombre').value.trim(), texto = $('msjTexto').value.trim();
+    if (!nombre || !texto) return;
+    const asunto = `Mensaje de ${nombre} desde la web`;
+    location.href = `mailto:${MAIL}?subject=${encodeURIComponent(asunto)}&body=${encodeURIComponent(texto + '\n\n— ' + nombre)}`;
+  });
+  $('copiarMail').addEventListener('click', async () => {
+    const b = $('copiarMail');
+    try { await navigator.clipboard.writeText(MAIL); b.textContent = '¡Copiado!'; }
+    catch { b.textContent = MAIL; }
+    setTimeout(() => { b.textContent = 'Copiar mail'; }, 2000);
   });
 
   // ---------- fotos sin menú de "guardar imagen" ni arrastre ----------

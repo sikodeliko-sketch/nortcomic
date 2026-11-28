@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css?v=2">
+<link rel="stylesheet" href="estilo.css?v=4">
 </head>
 <body>
 
@@ -23,8 +23,9 @@
     <span>NortComic</span>
   </a>
   <nav>
-    <a href="#proximo">Próximo evento</a>
+    <a href="#proximo">Próximo<span class="solo-pc"> evento</span></a>
     <a href="#galeria">Galería</a>
+    <a href="#mensajes">Contacto</a>
     <a class="ig" id="linkIg" href="https://www.instagram.com/nortcomic/" target="_blank" rel="noopener">Instagram</a>
   </nav>
 </header>
@@ -53,12 +54,36 @@
     <div id="albumFotos" class="grilla-fotos"></div>
   </section>
 
+  <section id="mensajes" class="seccion">
+    <h2 class="titulo-seccion"><span>Dejanos un mensajito</span></h2>
+    <div class="caja-mensaje">
+      <form id="formMensaje" class="form-mensaje">
+        <p class="form-intro">¿Querés tener un stand, venir de cosplay, proponer algo o simplemente saludarnos? Escribinos.</p>
+        <label>Tu nombre
+          <input type="text" id="msjNombre" name="nombre" maxlength="80" autocomplete="name" required>
+        </label>
+        <label>Tu mensaje
+          <textarea id="msjTexto" name="mensaje" rows="5" maxlength="2000" required></textarea>
+        </label>
+        <button type="submit" class="boton">Enviar mensaje</button>
+        <p class="form-nota">Se abre tu aplicación de correo con el mensaje listo para mandar.</p>
+      </form>
+      <div class="mail-directo">
+        <p class="subtitulo">O escribinos directo</p>
+        <a class="mail-link" href="mailto:nortcomic@gmail.com">nortcomic@gmail.com</a>
+        <button type="button" class="boton amarillo" id="copiarMail">Copiar mail</button>
+        <p class="subtitulo">También por Instagram</p>
+        <a class="boton blanco" id="msjIg" href="https://www.instagram.com/nortcomic/" target="_blank" rel="noopener">@nortcomic</a>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <footer class="pie">
   <img src="img/logo.png" alt="NortComic" width="52" height="88">
   <p>Cómics, manga, anime, cosplay y cultura pop en <strong>Jesús María, Córdoba</strong>.</p>
-  <p><a id="pieIg" href="https://www.instagram.com/nortcomic/" target="_blank" rel="noopener">@nortcomic en Instagram</a></p>
+  <p><a id="pieIg" href="https://www.instagram.com/nortcomic/" target="_blank" rel="noopener">@nortcomic en Instagram</a> · <a href="mailto:nortcomic@gmail.com">nortcomic@gmail.com</a></p>
 </footer>
 
 <div id="visor" class="visor" hidden role="dialog" aria-modal="true" aria-label="Foto ampliada">
@@ -71,6 +96,6 @@
   <button class="visor-flecha der" id="visorSig" aria-label="Foto siguiente">›</button>
 </div>
 
-<script src="app.js?v=2"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>
