@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css?v=4">
+<link rel="stylesheet" href="estilo.css?v=5">
 </head>
 <body>
 
@@ -62,11 +62,15 @@
         <label>Tu nombre
           <input type="text" id="msjNombre" name="nombre" maxlength="80" autocomplete="name" required>
         </label>
+        <label>Tu mail o Instagram <small>(para poder responderte)</small>
+          <input type="text" id="msjContacto" name="contacto" maxlength="120" autocomplete="email">
+        </label>
+        <input type="text" id="msjTrampa" name="_honey" tabindex="-1" autocomplete="off" class="trampa" aria-hidden="true">
         <label>Tu mensaje
           <textarea id="msjTexto" name="mensaje" rows="5" maxlength="2000" required></textarea>
         </label>
         <button type="submit" class="boton">Enviar mensaje</button>
-        <p class="form-nota">Se abre tu aplicación de correo con el mensaje listo para mandar.</p>
+        <p class="form-nota" id="msjEstado" role="status" aria-live="polite"></p>
       </form>
       <div class="mail-directo">
         <p class="subtitulo">O escribinos directo</p>
@@ -96,6 +100,6 @@
   <button class="visor-flecha der" id="visorSig" aria-label="Foto siguiente">›</button>
 </div>
 
-<script src="app.js?v=4"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>

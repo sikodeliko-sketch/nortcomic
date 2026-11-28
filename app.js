@@ -188,12 +188,38 @@
 
   // ---------- mensajes ----------
   const MAIL = 'nortcomic@gmail.com';
-  $('formMensaje').addEventListener('submit', e => {
+  // Los mensajes se mandan por FormSubmit (formsubmit.co) a la casilla de NortComic.
+  // Si el servicio falla, se ofrece abrir el correo del visitante con el mensaje armado.
+  $('formMensaje').addEventListener('submit', async e => {
     e.preventDefault();
     const nombre = $('msjNombre').value.trim(), texto = $('msjTexto').value.trim();
+    const contacto = $('msjContacto').value.trim();
     if (!nombre || !texto) return;
+    if ($('msjTrampa').value) return;   // lo completan solo los robots
+    const boton = e.target.querySelector('button[type=submit]'), estado = $('msjEstado');
     const asunto = `Mensaje de ${nombre} desde la web`;
-    location.href = `mailto:${MAIL}?subject=${encodeURIComponent(asunto)}&body=${encodeURIComponent(texto + '\n\n— ' + nombre)}`;
+    boton.disabled = true; boton.textContent = 'Enviando…';
+    estado.className = 'form-nota'; estado.textContent = '';
+    try {
+      const r = await fetch(`https://formsubmit.co/ajax/${MAIL}`, {
+        method: 'POST',
+        headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+        body: JSON.stringify({ Nombre: nombre, Contacto: contacto || '(no dejó)', Mensaje: texto,
+                               _subject: asunto, _template: 'table', _captcha: 'false',
+                               ...(contacto.includes('@') && !contacto.startsWith('@') ? { _replyto: contacto } : {}) })
+      });
+      const d = await r.json().catch(() => ({}));
+      if (!r.ok || String(d.success) !== 'true') throw new Error(d.message || r.status);
+      e.target.reset();
+      estado.className = 'form-nota ok';
+      estado.textContent = '¡Gracias! Te leímos. Si dejaste cómo contactarte, te respondemos pronto.';
+    } catch {
+      const cuerpo = `${texto}\n\n— ${nombre}${contacto ? ' (' + contacto + ')' : ''}`;
+      estado.className = 'form-nota error';
+      estado.innerHTML = `No se pudo enviar. Probá de nuevo o <a href="mailto:${MAIL}?subject=${encodeURIComponent(asunto)}&body=${encodeURIComponent(cuerpo)}">mandalo desde tu correo</a>.`;
+    } finally {
+      boton.disabled = false; boton.textContent = 'Enviar mensaje';
+    }
   });
   $('copiarMail').addEventListener('click', async () => {
     const b = $('copiarMail');
