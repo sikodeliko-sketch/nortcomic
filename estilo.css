@@ -230,3 +230,6 @@ img{max-width:100%;display:block}
 }
 .pie img{height:80px;width:auto}
 .pie a{color:var(--amarillo);font-weight:700}
+
+/* fotos: sin menú de guardar en celulares ni selección */
+img{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-user-drag:none}

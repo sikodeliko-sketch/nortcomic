@@ -186,6 +186,10 @@
     if (Math.abs(dx) > 50) abrirVisor(indiceVisor + (dx < 0 ? 1 : -1));
   });
 
+  // ---------- fotos sin menú de "guardar imagen" ni arrastre ----------
+  document.addEventListener('contextmenu', e => { if (e.target.closest('img, #visor')) e.preventDefault(); });
+  document.addEventListener('dragstart', e => { if (e.target.tagName === 'IMG') e.preventDefault(); });
+
   // ---------- arranque ----------
   fetch('datos/eventos.json', {cache:'no-store'})
     .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
