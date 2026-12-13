@@ -72,6 +72,14 @@ img{max-width:100%;display:block}
 @media (max-width:860px){.evento-grande{grid-template-columns:1fr}}
 @media (max-width:620px){.evento-grande{box-shadow:6px 6px 0 var(--rojo);margin-right:6px}}
 .evento-info{padding:clamp(18px,3.5vw,36px);display:flex;flex-direction:column;gap:16px}
+.reprogramado{
+  background:var(--amarillo);color:#000;border:3px solid #000;box-shadow:5px 5px 0 var(--rojo);
+  padding:12px 16px 14px;font-size:18px;line-height:1.3;
+}
+.reprogramado strong{
+  display:block;font-family:'Bangers',cursive;font-weight:400;letter-spacing:1.2px;
+  font-size:30px;line-height:1.1;color:var(--rojo-oscuro);text-transform:uppercase;
+}
 .evento-fecha-linea{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 .calendario{
   flex:0 0 auto;width:92px;text-align:center;border:3px solid #000;box-shadow:4px 4px 0 #000;background:#fff
@@ -127,12 +135,15 @@ img{max-width:100%;display:block}
 @media (max-width:860px){.evento-arte{border-left:0;border-top:4px solid #000;min-height:300px}}
 .evento-arte img.afiche{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
 .evento-arte img.personaje{
-  height:min(380px,80%);width:auto;position:relative;z-index:1;
-  filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 14px rgba(245,197,24,.8)) drop-shadow(8px 10px 0 rgba(0,0,0,.45));
+  height:min(430px,92%);width:auto;position:relative;z-index:1;
+  /* resplandor blanco que se abre a celeste, para que acompane la lluvia */
+  filter:drop-shadow(0 0 2px #fff) drop-shadow(0 0 9px rgba(255,255,255,.9))
+         drop-shadow(0 0 20px rgba(158,210,238,.8)) drop-shadow(0 0 34px rgba(120,186,222,.5))
+         drop-shadow(8px 10px 0 rgba(0,0,0,.35));
   animation:flotar 4s ease-in-out infinite;
 }
 .globo{
-  position:absolute;z-index:2;top:22px;left:18px;max-width:62%;
+  position:absolute;z-index:2;top:62px;left:18px;max-width:62%;
   background:#fff;color:#000;border:3px solid #000;border-radius:50% / 42%;
   padding:16px 22px;font-family:'Bangers',cursive;letter-spacing:1px;font-size:clamp(20px,2.4vw,26px);line-height:1.05;text-align:center;
   box-shadow:4px 4px 0 #000;
@@ -141,6 +152,8 @@ img{max-width:100%;display:block}
   content:'';position:absolute;bottom:-20px;right:26%;
   border:12px solid transparent;border-top:20px solid #000;
 }
+/* en pantalla angosta el panel es mas bajo: si el globo baja tanto, tapa el paraguas */
+@media (max-width:860px){.globo{top:24px}}
 @keyframes flotar{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-10px) rotate(1deg)}}
 @media (prefers-reduced-motion:reduce){.evento-arte img.personaje{animation:none}}
 

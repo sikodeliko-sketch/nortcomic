@@ -1,13 +1,16 @@
 {
-  "_ayuda": "Cada evento va en la lista. fecha = AAAA-MM-DD. Si la fecha ya pasó, la página lo muestra en la galería; si no, arriba como próximo evento. Las fotos se ponen en fotos/<id>/ y se corre herramientas/actualizar_fotos.py, que completa 'fotos' solo.",
+  "_ayuda": "Cada evento va en la lista. fecha = AAAA-MM-DD. Si la fecha ya pasó, la página lo muestra en la galería; si no, arriba como próximo evento. Las fotos se ponen en fotos/<id>/ y se corre herramientas/actualizar_fotos.py, que completa 'fotos' solo. Si un evento se pasa de fecha, se cambia 'fecha' y 'hora' y se agrega 'reprogramado' con el motivo; 'globo' cambia el texto del cartelito y 'personaje' el dibujo de la derecha.",
   "instagram": "https://www.instagram.com/nortcomic/",
   "eventos": [
     {
       "id": "frikolecta-2026",
       "nombre": "Frikolecta Solidaria",
       "bajada": "Despedimos el año con la mejor comunidad de Jesús María",
-      "fecha": "2026-12-13",
-      "hora": "16:00",
+      "reprogramado": "Se suspendió por el clima el domingo 13. La nueva fecha es el sábado 19 de diciembre a las 14 hs, en el mismo lugar y con todo lo que estaba anunciado.",
+      "globo": "¡Reprogramado! Sábado 19, 14 hs",
+      "personaje": "img/personaje-paraguas.png",
+      "fecha": "2026-12-19",
+      "hora": "14:00",
       "lugar": "Explanada del Ferrocarril",
       "ciudad": "Jesús María, Córdoba",
       "mapa": "https://www.google.com/maps/search/?api=1&query=Explanada+del+Ferrocarril+Jes%C3%BAs+Mar%C3%ADa+C%C3%B3rdoba",

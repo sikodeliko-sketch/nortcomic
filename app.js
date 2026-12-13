@@ -62,14 +62,19 @@
       `<a class="boton blanco" href="${esc(datos.instagram)}" target="_blank" rel="noopener">Ver en Instagram</a>`
     ].join('');
 
+    const globo = ev.globo || `¡Te esperamos el ${f.getDate()} de ${MESES[f.getMonth()]}!`;
     const arte = ev.afiche
       ? `<img class="afiche" src="${esc(ev.afiche)}" alt="Afiche de ${esc(ev.nombre)}">`
-      : `<div class="globo">¡Te esperamos el ${f.getDate()} de ${MESES[f.getMonth()]}!</div>
-         <img class="personaje" src="img/personaje.png" alt="">`;
+      : `<div class="globo">${esc(globo)}</div>
+         <img class="personaje" src="${esc(ev.personaje || 'img/personaje.png')}" alt="">`;
+
+    const aviso = ev.reprogramado
+      ? `<div class="reprogramado"><strong>Evento reprogramado</strong>${esc(ev.reprogramado)}</div>` : '';
 
     caja.innerHTML = `
       <article class="evento-grande">
         <div class="evento-info">
+          ${aviso}
           <div class="evento-fecha-linea">
             <div class="calendario" aria-hidden="true">
               <div class="dia-sem">${DIAS[f.getDay()].slice(0,3)}</div>
